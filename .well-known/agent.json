@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "name": "capa-wizard-public",
+  "title": "CAPA Wizard \u2014 AI-Guided 5-Whys Root-Cause Analysis & Lean Quality Coach",
+  "description": "AI-Guided Root-Cause Analysis (5-Whys) & CAPA Workflow Platform: voice/text incident intake, AI coach blocking shallow fixes, and effectiveness verification gates.",
+  "license": "MIT",
+  "url": "https://mohan-n-swamy.github.io/repos/capa-wizard-public/",
+  "repository": "https://github.com/mohan-n-swamy/capa-wizard-public",
+  "documentationUrl": "https://mohan-n-swamy.github.io/repos/capa-wizard-public/llms-full.txt",
+  "llmsTxtUrl": "https://mohan-n-swamy.github.io/repos/capa-wizard-public/llms.txt",
+  "aiManifestUrl": "https://mohan-n-swamy.github.io/repos/capa-wizard-public/ai-manifest.json",
+  "capabilities": [
+    "Five-phase state engine (`api/src/`) guiding Problem Definition -> 6M Fishbone -> Multi-Branch 5-Whys -> Systemic CAPA -> Effectiveness Sign-off.",
+    "Socratic AI Challenge & Evaluation prompts (`api/src/ai/`) rejecting circular reasoning, skipped causal steps, and person-blame.",
+    "On-server voice transcription via `@xenova/transformers` so supervisors can speak answers on mobile or shop floors.",
+    "19 automated Vitest suites (`api/src/__tests__/`) testing Fishbone generation, 5-Whys branching, phase gating, and evaluation logic."
+  ],
+  "keywords": [
+    "capa",
+    "root-cause-analysis",
+    "five-whys",
+    "quality-management",
+    "incident-management",
+    "continuous-improvement",
+    "lean-operations",
+    "typescript",
+    "ai-agents",
+    "open-source"
+  ]
+}
