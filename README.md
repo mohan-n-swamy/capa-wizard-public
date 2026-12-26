@@ -1,5 +1,7 @@
 # CAPA Wizard — AI-Guided 5-Whys Root-Cause Analysis & Lean Quality Coach
 
+[![Start](https://github.com/mohan-n-swamy/capa-wizard-public/actions/workflows/start.yml/badge.svg)](https://github.com/mohan-n-swamy/capa-wizard-public/actions/workflows/start.yml)
+
 A full-stack AI-guided Root-Cause Analysis (RCA), 6M Fishbone, and Corrective & Preventive Action (CAPA) platform (TypeScript, Express, React, PostgreSQL) featuring local Whisper voice intake, multi-branch 5-Whys trees, and a Socratic Lean quality coach that blocks shallow 'human error / retrain staff' fixes.
 
 ![CAPA Wizard — AI-Guided 5-Whys Root-Cause Analysis & Lean Quality Coach Overview](docs/screens/overview.png)
