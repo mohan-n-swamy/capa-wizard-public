@@ -1,5 +1,7 @@
 # CAPA Wizard — AI-Guided 5-Whys Root-Cause Analysis & Lean Quality Coach
 
+[![Start](https://github.com/mohan-n-swamy/capa-wizard-public/actions/workflows/start.yml/badge.svg)](https://github.com/mohan-n-swamy/capa-wizard-public/actions/workflows/start.yml)
+
 A full-stack AI-guided Root-Cause Analysis (RCA), 6M Fishbone, and Corrective & Preventive Action (CAPA) platform (TypeScript, Express, React, PostgreSQL) featuring local Whisper voice intake, multi-branch 5-Whys trees, and a Socratic Lean quality coach that blocks shallow 'human error / retrain staff' fixes.
 
 ![CAPA Wizard — AI-Guided 5-Whys Root-Cause Analysis & Lean Quality Coach Overview](docs/screens/overview.png)
@@ -17,16 +19,19 @@ Most postmortems and CAPA trackers fail because busy teams stop two 'Whys' too e
 - On-server voice transcription via `@xenova/transformers` so supervisors can speak answers on mobile or shop floors.
 - 19 automated Vitest suites (`api/src/__tests__/`) testing Fishbone generation, 5-Whys branching, phase gating, and evaluation logic.
 
-## Quickstart (Under 5 Minutes)
+## Quickstart
 
 ```bash
-git clone https://github.com/mohan-n-swamy/capa-wizard-public.git
-cd capa-wizard-public
-cp .env.example .env
-node bin/capa-demo.mjs                  # run zero-credential Lean shallow-fix rejection demo
-cd api && npm install && npm test       # run all 19 Vitest RCA, Fishbone & phase-engine suites
-docker compose up -d                    # start PostgreSQL + API + React CAPA Wizard UI
+git clone https://github.com/mohan-n-swamy/capa-wizard-public.git && cd capa-wizard-public && make start
 ```
+
+When it works, you see the Lean shallow-fix rejection JSON from `bin/capa-demo.mjs` followed by `97 passed` API Vitest tests in `api/`.
+
+Prerequisites: Node.js 20+, `npm`, `make`.
+
+Next:
+- From the repository root (where `.env` lives), start PostgreSQL and the API container: `docker compose up -d db api` (`docker-compose.yml` also declares `frontend` and `stt` build contexts `./frontend` and `./stt`, which are not included in this repository).
+- Or run database migrations and the API locally against PostgreSQL: `cd api && npm run migrate && npm run dev`.
 
 ## Configure for Your Organization
 
